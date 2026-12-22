@@ -6,8 +6,8 @@ const BALLS=[
   {d:128,f:'brands/vucar.png',           n:'Vucar',               fill:1, url:'https://vucar.vn/',              site:'vucar.vn'},
   {d:120,f:'brands/snapvid-app.png',     n:'Snapvid.ai',          fill:1, fb:'brands/snapvid.png',     url:'https://snapvid.ai/',            site:'snapvid.ai'},
   {d:126,f:'brands/fptshop-app.png',     n:'FPT Shop',            fill:1, fb:'brands/fptshop.png',     url:'https://fptshop.com.vn/',        site:'fptshop.com.vn'},
-  {d:122,f:'brands/dontchurn.png',       n:'DontChurn',           fill:1, url:'https://dontchurn.io/',          site:'dontchurn.io'},
-  {d:118,f:'brands/tugan.png',           n:'Tugan.ai',            fill:1, url:'https://tugan.ai/',              site:'tugan.ai'},
+  {d:122,f:'brands/skcc.png',            n:'SK C&amp;C',          fill:1, url:'https://www.skax.co.kr/',        site:'skax.co.kr'},
+  {d:118,f:'brands/honda.png',           n:'Honda',               fill:1, url:'https://global.honda/',          site:'global.honda'},
   {d:116,f:'brands/contentdash-app.png', n:'ContentDash',         fill:1, fb:'brands/contentdash.png', url:'https://www.contentdash.app/',   site:'contentdash.app'},
   {d:114,f:'brands/cdg-app.png',         n:'ComfortDelGro (Zig)', fill:1, fb:'brands/cdg.png',         url:'https://www.comfortdelgro.com/', site:'comfortdelgro.com'}
 ];

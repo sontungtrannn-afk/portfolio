@@ -336,6 +336,9 @@
   .sectitle i{flex:none;height:1px;background:var(--line-2);width:calc(50vw - 50% - 14px);margin-left:calc(50% - 50vw);margin-right:14px}
   /* the AI work sits in its own 3-column grid so it never inherits the 4-col spans */
   .strip3{display:grid;gap:var(--gap);grid-template-columns:repeat(auto-fit,minmax(280px,1fr));background:none;border:0;min-height:0}
+  /* four AI & SaaS cards: 2x2, one column on phones */
+  .strip3--duo{grid-template-columns:1fr}
+  @media(min-width:641px){.strip3--duo{grid-template-columns:repeat(2,minmax(0,1fr))}}
   /* AI strip: card height = 24px offset + 90% of the mock, so the visual crops 10% at the bottom
      instead of leaving dead space. cqw resolves against .proj--sm (the container), NOT .proj-shot. */
   .proj--sm{min-height:0;container-type:inline-size}
@@ -401,7 +404,7 @@
 
       <div class="sectitle t-full w4"><i></i><b>I have designed AI &amp; SaaS products for 4 years</b></div>
 
-      <div class="strip3 t-full w4">
+      <div class="strip3 strip3--duo t-full w4">
         <a class="tile proj link-tile proj--sm" data-tip="mapedu.com" href="https://mapedu.com" target="_blank" rel="noopener">
           <div class="proj-shot"><div class="device device--pc" style="--acc:#4C6B3C"><div class="browser"><div class="bbar"><i></i><i></i><i></i><span class="burl"></span></div><img class="bshot" src="shots/mapedu.png" alt="mapEDU - Insight dashboard" /></div></div></div>
           <div class="proj-body">
@@ -424,14 +427,25 @@
           </div>
         </a>
 
-        <a class="tile proj link-tile proj--sm" data-tip="reach.cat" href="https://reach.cat" target="_blank" rel="noopener">
-          <div class="proj-shot"><div class="device device--pc" style="--acc:#3E5B86"><div class="browser"><div class="bbar"><i></i><i></i><i></i><span class="burl"></span></div><img class="bshot" src="shots/reach.png" alt="Reach.cat - Business dashboard" /></div></div></div>
+        <a class="tile proj link-tile proj--sm" data-tip="tugan.ai" href="https://tugan.ai" target="_blank" rel="noopener">
+          <div class="proj-shot"><div class="device device--pc" style="--acc:#3E5B86"><div class="browser"><div class="bbar bbar--dark"><i></i><i></i><i></i><span class="burl"></span></div><img class="bshot" src="shots/tugan.png" alt="Tugan.ai - Dashboard" /></div></div></div>
           <div class="proj-body">
             <div class="proj-head">
-              <h3>Reach.cat</h3>
-              <div class="tags"><span class="badge b-blue">Marketing</span><span class="badge b-green">SaaS</span></div>
+              <h3>Tugan.ai</h3>
+              <div class="tags"><span class="badge b-amber">Generative AI</span><span class="badge b-green">SaaS</span></div>
             </div>
-            <p class="proj-desc">Personalized outreach at scale with AI</p>
+            <p class="proj-desc">Turn one piece of content into many with AI</p>
+          </div>
+        </a>
+
+        <a class="tile proj link-tile proj--sm" data-tip="dontchurn.io" href="https://dontchurn.io" target="_blank" rel="noopener">
+          <div class="proj-shot"><div class="device device--pc" style="--acc:#6A5494"><div class="browser"><div class="bbar"><i></i><i></i><i></i><span class="burl"></span></div><img class="bshot" src="shots/dontchurn.png" alt="DontChurn - Dashboard" /></div></div></div>
+          <div class="proj-body">
+            <div class="proj-head">
+              <h3>DontChurn</h3>
+              <div class="tags"><span class="badge b-green">SaaS</span><span class="badge b-lilac">Retention</span></div>
+            </div>
+            <p class="proj-desc">Reduce churn with customizable cancellation flows</p>
           </div>
         </a>
       </div>
@@ -446,8 +460,8 @@
           <a class="bc bc--fill" style="width:13.751%;left:0.000%;top:0.000%;--tx:753.8%;--rot:863.8deg" href="https://vucar.vn/" target="_blank" rel="noopener" data-site="vucar.vn" aria-label="vucar.vn"><img src="brands/vucar.png" alt="Vucar" /></a>
           <a class="bc bc--fill" style="width:12.891%;left:16.215%;top:6.250%;--tx:678.3%;--rot:777.2deg" href="https://snapvid.ai/" target="_blank" rel="noopener" data-site="snapvid.ai" aria-label="snapvid.ai"><img src="brands/snapvid-app.png" alt="Snapvid.ai" onerror="this.onerror=null;this.parentNode.classList.remove('bc--fill');this.src='brands/snapvid.png'" /></a>
           <a class="bc bc--fill" style="width:13.536%;left:31.251%;top:1.563%;--tx:534.9%;--rot:612.9deg" href="https://fptshop.com.vn/" target="_blank" rel="noopener" data-site="fptshop.com.vn" aria-label="fptshop.com.vn"><img src="brands/fptshop-app.png" alt="FPT Shop" onerror="this.onerror=null;this.parentNode.classList.remove('bc--fill');this.src='brands/fptshop.png'" /></a>
-          <a class="bc bc--fill" style="width:13.106%;left:46.289%;top:4.688%;--tx:437.7%;--rot:501.5deg" href="https://dontchurn.io/" target="_blank" rel="noopener" data-site="dontchurn.io" aria-label="dontchurn.io"><img src="brands/dontchurn.png" alt="DontChurn" /></a>
-          <a class="bc bc--fill" style="width:12.676%;left:61.542%;top:7.813%;--tx:332.2%;--rot:380.7deg" href="https://tugan.ai/" target="_blank" rel="noopener" data-site="tugan.ai" aria-label="tugan.ai"><img src="brands/tugan.png" alt="Tugan.ai" /></a>
+          <a class="bc bc--fill" style="width:13.106%;left:46.289%;top:4.688%;--tx:437.7%;--rot:501.5deg" href="https://www.skax.co.kr/" target="_blank" rel="noopener" data-site="skax.co.kr" aria-label="skax.co.kr"><img src="brands/skcc.png" alt="SK C&amp;C" /></a>
+          <a class="bc bc--fill" style="width:12.676%;left:61.542%;top:7.813%;--tx:332.2%;--rot:380.7deg" href="https://global.honda/" target="_blank" rel="noopener" data-site="global.honda" aria-label="global.honda"><img src="brands/honda.png" alt="Honda" /></a>
           <a class="bc bc--fill" style="width:12.462%;left:74.647%;top:9.375%;--tx:232.8%;--rot:266.7deg" href="https://www.contentdash.app/" target="_blank" rel="noopener" data-site="contentdash.app" aria-label="contentdash.app"><img src="brands/contentdash-app.png" alt="ContentDash" onerror="this.onerror=null;this.parentNode.classList.remove('bc--fill');this.src='brands/contentdash.png'" /></a>
           <a class="bc bc--fill" style="width:12.247%;left:87.753%;top:10.938%;--tx:129.8%;--rot:148.8deg" href="https://www.comfortdelgro.com/" target="_blank" rel="noopener" data-site="comfortdelgro.com" aria-label="comfortdelgro.com"><img src="brands/cdg-app.png" alt="ComfortDelGro (Zig)" onerror="this.onerror=null;this.parentNode.classList.remove('bc--fill');this.src='brands/cdg.png'" /></a>
         </div>
